@@ -1,0 +1,1 @@
+services:\n  - type: web\n    name: mega-tools\n    runtime: python\n    buildCommand: pip install -r requirements.txt\n    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT\n    plan: free\n
